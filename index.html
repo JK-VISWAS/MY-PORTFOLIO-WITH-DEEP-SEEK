@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Durga Prasad Kakileti - Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+  <!-- AOS CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <style>
+    /* Custom scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #1a202c;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #4a5568;
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #718096;
+    }
+    /* Sticky Navbar */
+    .sticky-nav {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+  </style>
+</head>
+<body class="bg-gray-900 text-gray-100 font-sans">
+  <!-- Navigation Bar -->
+  <nav class="sticky-nav bg-gray-800 shadow-lg">
+    <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+      <div class="text-xl font-bold text-blue-400">Durga Prasad Kakileti</div>
+      <div class="hidden md:flex space-x-6">
+        <a href="#summary" class="text-gray-300 hover:text-blue-400 transition-colors">Summary</a>
+        <a href="#skills" class="text-gray-300 hover:text-blue-400 transition-colors">Skills</a>
+        <a href="#experience" class="text-gray-300 hover:text-blue-400 transition-colors">Experience</a>
+        <a href="#projects" class="text-gray-300 hover:text-blue-400 transition-colors">Projects</a>
+        <a href="#certifications" class="text-gray-300 hover:text-blue-400 transition-colors">Certifications</a>
+        <a href="#achievements" class="text-gray-300 hover:text-blue-400 transition-colors">Achievements</a>
+      </div>
+      <!-- Mobile Menu Button -->
+      <button id="mobile-menu-button" class="md:hidden text-blue-400 focus:outline-none">
+        <i class="fas fa-bars text-2xl"></i>
+      </button>
+    </div>
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="md:hidden hidden bg-gray-800">
+      <div class="flex flex-col space-y-4 px-4 py-2">
+        <a href="#summary" class="text-gray-300 hover:text-blue-400 transition-colors">Summary</a>
+        <a href="#skills" class="text-gray-300 hover:text-blue-400 transition-colors">Skills</a>
+        <a href="#experience" class="text-gray-300 hover:text-blue-400 transition-colors">Experience</a>
+        <a href="#projects" class="text-gray-300 hover:text-blue-400 transition-colors">Projects</a>
+        <a href="#certifications" class="text-gray-300 hover:text-blue-400 transition-colors">Certifications</a>
+        <a href="#achievements" class="text-gray-300 hover:text-blue-400 transition-colors">Achievements</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Header Section -->
+  <header class="bg-gray-800 py-8 shadow-lg">
+    <div class="container mx-auto px-4 text-center">
+      <!-- Profile Picture -->
+      <div class="flex justify-center" data-aos="zoom-in">
+        <img src="bannnu-modified.png" alt="Durga Prasad Kakileti" class="w-24 h-24 md:w-32 md:h-32 rounded-full border-4 border-blue-400 shadow-lg">
+      </div>
+      <!-- Headline -->
+      <h1 class="text-2xl sm:text-3xl md:text-4xl font-bold text-blue-400 mt-4" data-aos="fade-up">Durga Prasad Kakileti</h1>
+      <!-- Tagline -->
+      <p class="mt-2 text-base sm:text-lg text-gray-300" data-aos="fade-up" data-aos-delay="100">Full-Stack Developer | Cloud Enthusiast | AI Integrator</p>
+      <!-- Contact Links -->
+      <div class="mt-4 flex flex-col sm:flex-row justify-center space-y-2 sm:space-y-0 sm:space-x-4" data-aos="fade-up" data-aos-delay="200">
+        <a href="mailto:durgaprasadkakileti@gmail.com" class="text-blue-400 hover:text-blue-300 transition-colors">
+          <i class="fas fa-envelope"></i> durgaprasadkakileti@gmail.com
+        </a>
+        <a href="tel:+919392604899" class="text-blue-400 hover:text-blue-300 transition-colors">
+          <i class="fas fa-phone"></i> +91-9392604899
+        </a>
+        <a href="https://www.linkedin.com/in/durga-prasad-kakileti-bannu/" class="text-blue-400 hover:text-blue-300 transition-colors">
+          <i class="fab fa-linkedin"></i> LinkedIn
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="container mx-auto px-4 py-8">
+    <!-- Professional Summary -->
+    <section id="summary" class="mb-12" data-aos="fade-up">
+      <h2 class="text-2xl md:text-3xl font-bold text-blue-400 mb-6 border-b-2 border-blue-400 pb-2">Professional Summary</h2>
+      <p class="text-gray-300 leading-relaxed">
+        Dynamic Computer Science professional with hands-on experience in web development and cloud computing. Skilled in HTML, CSS, JavaScript, and frameworks like React and Flask. Dedicated to building user-focused applications and committed to continuous learning.
+      </p>
+    </section>
+
+    <!-- Technical Skills -->
+    <section id="skills" class="mb-12" data-aos="fade-up">
+      <h2 class="text-2xl md:text-3xl font-bold text-blue-400 mb-6 border-b-2 border-blue-400 pb-2">Technical Skills</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="bg-gray-800 p-6 rounded-lg shadow-lg hover:shadow-xl transition-shadow" data-aos="zoom-in">
+          <h3 class="font-semibold text-blue-400">Programming Languages</h3>
+          <p class="text-gray-300">Python, Java (Basic), C</p>
+        </div>
+        <div class="bg-gray-800 p-6 rounded-lg shadow-lg hover:shadow-xl transition-shadow" data-aos="zoom-in" data-aos-delay="100">
+          <h3 class="font-semibold text-blue-400">Web Technologies</h3>
+          <p class="text-gray-300">HTML5, CSS3, JavaScript, React.js, Flask, Tailwind CSS</p>
+        </div>
+        <div class="bg-gray-800 p-6 rounded-lg shadow-lg hover:shadow-xl transition-shadow" data-aos="zoom-in" data-aos-delay="200">
+          <h3 class="font-semibold text-blue-400">Databases</h3>
+          <p class="text-gray-300">MongoDB, MySQL</p>
+        </div>
+        <div class="bg-gray-800 p-6 rounded-lg shadow-lg hover:shadow-xl transition-shadow" data-aos="zoom-in" data-aos-delay="300">
+          <h3 class="font-semibold text-blue-400">AI & Automation</h3>
+          <p class="text-gray-300">ChatGPT, Prompt Engineering</p>
+        </div>
+        <div class="bg-gray-800 p-6 rounded-lg shadow-lg hover:shadow-xl transition-shadow" data-aos="zoom-in" data-aos-delay="400">
+          <h3 class="font-semibold text-blue-400">Soft Skills</h3>
+          <p class="text-gray-300">Strategic Problem-Solving, Technical Communication, Team Collaboration, Process Optimization</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Professional Experience -->
+    <section id="experience" class="mb-12" data-aos="fade-up">
+      <h2 class="text-2xl md:text-3xl font-bold text-blue-400 mb-6 border-b-2 border-blue-400 pb-2">Professional Experience</h2>
+      <div class="space-y-6">
+        <div class="bg-gray-800 p-6 rounded-lg shadow-lg hover:shadow-xl transition-shadow" data-aos="zoom-in">
+          <h3 class="font-semibold text-blue-400">Web Development Intern</h3>
+          <p class="text-gray-400">Linta Technologies | Dec 2023 - May 2024</p>
+          <ul class="list-disc list-inside text-gray-300 mt-2">
+            <li>Engineered high-performance Flask applications with MongoDB integration, achieving a 50% reduction in load times.</li>
+            <li>Architected automated testing frameworks, delivering 95% code coverage.</li>
+            <li>Enhanced database efficiency through strategic indexing and query optimization.</li>
+          </ul>
+        </div>
+        <div class="bg-gray-800 p-6 rounded-lg shadow-lg hover:shadow-xl transition-shadow" data-aos="zoom-in" data-aos-delay="100">
+          <h3 class="font-semibold text-blue-400">Cloud Computing Intern</h3>
+          <p class="text-gray-400">ExcelR | July 2024 - Aug 2024</p>
+          <ul class="list-disc list-inside text-gray-300 mt-2">
+            <li>Restructured AWS infrastructure, boosting resource utilization by 40%.</li>
+            <li>Constructed microservices architecture using AWS Lambda and API Gateway.</li>
+            <li>Spearheaded cloud migration initiatives, reducing operational costs by 30%.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="mb-12" data-aos="fade-up">
+      <h2 class="text-2xl md:text-3xl font-bold text-blue-400 mb-6 border-b-2 border-blue-400 pb-2">Projects</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="bg-gray-800 p-6 rounded-lg shadow-lg hover:shadow-xl transition-shadow" data-aos="zoom-in">
+          <h3 class="font-semibold text-blue-400">Expense Tracker</h3>
+          <p class="text-gray-400">Python, Flask, MongoDB, Tailwind CSS</p>
+          <ul class="list-disc list-inside text-gray-300 mt-2">
+            <li>Engineered a full-stack expense management application with MongoDB.</li>
+            <li>Developed responsive UI with Tailwind CSS and Flask templates.</li>
+          </ul>
+          <a href="https://github.com/Bannu-Royals/Expense-Tracker-python" target="_blank" class="mt-4 inline-block text-blue-400 hover:text-blue-300 transition-colors">
+            <i class="fas fa-external-link-alt"></i> View Project
+          </a>
+        </div>
+        <div class="bg-gray-800 p-6 rounded-lg shadow-lg hover:shadow-xl transition-shadow" data-aos="zoom-in" data-aos-delay="100">
+          <h3 class="font-semibold text-blue-400">ATM Simulation</h3>
+          <p class="text-gray-400">Python, Flask, Tailwind CSS</p>
+          <ul class="list-disc list-inside text-gray-300 mt-2">
+            <li>Developed a secure banking simulation system with JWT authentication.</li>
+            <li>Implemented responsive dashboard using Flask and Tailwind CSS.</li>
+          </ul>
+          <a href="https://github.com/Bannu-Royals/ATM-FLASK-PROJECT" target="_blank" class="mt-4 inline-block text-blue-400 hover:text-blue-300 transition-colors">
+            <i class="fas fa-external-link-alt"></i> View Project
+          </a>
+        </div>
+        <div class="bg-gray-800 p-6 rounded-lg shadow-lg hover:shadow-xl transition-shadow" data-aos="zoom-in" data-aos-delay="200">
+          <h3 class="font-semibold text-blue-400">Quiz Web Application</h3>
+          <p class="text-gray-400">HTML, JavaScript, ChatGPT</p>
+          <ul class="list-disc list-inside text-gray-300 mt-2">
+            <li>Built an interactive learning platform with AI-powered feedback.</li>
+            <li>Optimized application performance through client-side caching.</li>
+          </ul>
+          <a href="https://github.com/Bannu-Royals/QUIZ-APP" target="_blank" class="mt-4 inline-block text-blue-400 hover:text-blue-300 transition-colors">
+            <i class="fas fa-external-link-alt"></i> View Project
+          </a>
+        </div>
+        <div class="bg-gray-800 p-6 rounded-lg shadow-lg hover:shadow-xl transition-shadow" data-aos="zoom-in" data-aos-delay="300">
+          <h3 class="font-semibold text-blue-400">Simple Web-Based Dictionary</h3>
+          <p class="text-gray-400">Html, Tailwind CSS, JavaScript</p>
+          <ul class="list-disc list-inside text-gray-300 mt-2">
+            <li>Developed a web-based dictionary application with Flask backend.</li>
+            <li>Integrated with a dictionary API for real-time word definitions.</li>
+          </ul>
+          <a href="https://github.com/Bannu-Royals/DICTIONARY-APP" target="_blank" class="mt-4 inline-block text-blue-400 hover:text-blue-300 transition-colors">
+            <i class="fas fa-external-link-alt"></i> View Project
+          </a>
+        </div>
+        <div class="bg-gray-800 p-6 rounded-lg shadow-lg hover:shadow-xl transition-shadow" data-aos="zoom-in" data-aos-delay="400">
+          <h3 class="font-semibold text-blue-400">URL Shortener</h3>
+          <p class="text-gray-400">Python, Flask, Html</p>
+          <ul class="list-disc list-inside text-gray-300 mt-2">
+            <li>Built a URL shortening service with Flask and MongoDB.</li>
+            <li>Implemented user-friendly interface and analytics for shortened URLs.</li>
+          </ul>
+          <a href="https://github.com/Bannu-Royals/URL_SHORTENER" target="_blank" class="mt-4 inline-block text-blue-400 hover:text-blue-300 transition-colors">
+            <i class="fas fa-external-link-alt"></i> View Project
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications -->
+    <section id="certifications" class="mb-12" data-aos="fade-up">
+      <h2 class="text-2xl md:text-3xl font-bold text-blue-400 mb-6 border-b-2 border-blue-400 pb-2">Certifications</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="bg-gray-800 p-6 rounded-lg shadow-lg hover:shadow-xl transition-shadow" data-aos="zoom-in">
+          <h3 class="font-semibold text-blue-400">HTML & CSS</h3>
+          <p class="text-gray-400">bitLabs</p>
+        </div>
+        <div class="bg-gray-800 p-6 rounded-lg shadow-lg hover:shadow-xl transition-shadow" data-aos="zoom-in" data-aos-delay="100">
+          <h3 class="font-semibold text-blue-400">Java - Mastering the Fundamentals</h3>
+          <p class="text-gray-400">Scaler</p>
+        </div>
+        <div class="bg-gray-800 p-6 rounded-lg shadow-lg hover:shadow-xl transition-shadow" data-aos="zoom-in" data-aos-delay="200">
+          <h3 class="font-semibold text-blue-400">Python</h3>
+          <p class="text-gray-400">GUVI Geek Networks, IITM Research Park</p>
+        </div>
+        <div class="bg-gray-800 p-6 rounded-lg shadow-lg hover:shadow-xl transition-shadow" data-aos="zoom-in" data-aos-delay="300">
+          <h3 class="font-semibold text-blue-400">Introduction to Generative AI</h3>
+          <p class="text-gray-400">upGrad</p>
+        </div>
+        <div class="bg-gray-800 p-6 rounded-lg shadow-lg hover:shadow-xl transition-shadow" data-aos="zoom-in" data-aos-delay="400">
+          <h3 class="font-semibold text-blue-400">ChatGPT Prompt Engineering</h3>
+          <p class="text-gray-400">DeepLearning.AI</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Achievements -->
+    <section id="achievements" class="mb-12" data-aos="fade-up">
+      <h2 class="text-2xl md:text-3xl font-bold text-blue-400 mb-6 border-b-2 border-blue-400 pb-2">Achievements</h2>
+      <div class="bg-gray-800 p-6 rounded-lg shadow-lg hover:shadow-xl transition-shadow" data-aos="zoom-in">
+        <ul class="list-disc list-inside text-gray-300">
+          <li>Won College Hackathon by developing a MERN-stack event registration system.</li>
+          <li>Achieved top 5% academic ranking with 97% score in Senior Secondary Education.</li>
+          <li>Completed 2 technical internships in full-stack development and AWS cloud computing.</li>
+          <li>Earned 5 industry certifications in web development, Python, Java, and AI technologies.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-gray-800 py-6 text-center">
+    <p class="text-gray-300">&copy; 2024 Durga Prasad Kakileti. All rights reserved.</p>
+  </footer>
+
+  <!-- AOS JS -->
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    // Initialize AOS
+    AOS.init({
+      duration: 800, // Animation duration
+      once: true, // Whether animation should happen only once
+    });
+
+    // Mobile Menu Toggle
+    const mobileMenuButton = document.getElementById('mobile-menu-button');
+    const mobileMenu = document.getElementById('mobile-menu');
+
+    mobileMenuButton.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+  </script>
+</body>
+</html>
